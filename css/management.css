@@ -1,0 +1,36 @@
+/* =====================================================
+   css/management.css  (Owner: Member 3)
+   Extra styles for the manager and admin pages only.
+   Load it AFTER style.css (colours come from its variables).
+   ===================================================== */
+
+/* Tables: keep a readable width and scroll inside the table box on small screens */
+.table-wrap table {
+  min-width: 560px;
+}
+
+td .btn {
+  margin: 0 6px 4px 0;
+}
+
+td small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Revenue bars (reports page) */
+.bar {
+  width: 100%;
+  min-width: 100px;
+  height: 12px;
+  background: var(--light);
+  border-radius: 6px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+  border-radius: 6px;
+}

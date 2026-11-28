@@ -1,0 +1,208 @@
+/* =====================================================
+   css/customer.css  (Owner: Member 2)
+   Extra styles for the customer pages only.
+   Load it AFTER style.css (colours come from its variables).
+   Sections: 1. Facilities  2. Slots  3. Bookings  4. Reviews
+   5. Receipt and printing
+   ===================================================== */
+
+/* ---------- 1. Facilities ---------- */
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0 14px;
+}
+
+.filter-buttons .btn {
+  margin-right: 8px;
+}
+
+.result-count {
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+.facility-grid {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.facility-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.facility-card .btn {
+  margin-top: auto;
+}
+
+.facility-photo,
+.photo-placeholder {
+  width: 100%;
+  height: 110px;
+  margin-bottom: 10px;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.photo-large {
+  height: 160px;
+}
+
+/* ---------- 2. Slots ---------- */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.slot-btn {
+  padding: 8px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--primary-dark);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+}
+
+.slot-btn:hover {
+  background: var(--light);
+}
+
+.slot-btn.slot-selected,
+.slot-btn.slot-selected:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.slot-btn:disabled {
+  border-color: var(--border);
+  background: var(--field-bg);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.selected-summary {
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+/* ---------- 3. Bookings ---------- */
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.booking-actions {
+  margin-top: 10px;
+}
+
+.booking-actions .btn {
+  margin: 0 6px 6px 0;
+}
+
+.panel {
+  margin-top: 10px;
+  padding: 12px;
+  background: var(--light);
+  border-radius: var(--radius);
+}
+
+/* ---------- 4. Reviews ---------- */
+.review-item {
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+}
+
+.review-item p {
+  margin-bottom: 2px;
+}
+
+.stars {
+  color: var(--primary);
+  letter-spacing: 2px;
+}
+
+/* ---------- 5. Receipt and printing ---------- */
+.receipt-card {
+  max-width: 620px;
+  padding: 12px 16px;
+}
+
+.receipt-card h1 {
+  margin-bottom: 2px;
+}
+
+.receipt-card p {
+  margin-bottom: 6px;
+}
+
+.receipt-table th {
+  width: 40%;
+  background: var(--light);
+  color: var(--text);
+}
+
+.receipt-table th,
+.receipt-table td {
+  padding: 3px 10px;
+}
+
+.receipt-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 620px;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 800px) {
+  .filter-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-large {
+    height: 130px;
+  }
+}
+
+/* When printing the receipt, hide the menus and buttons */
+@media print {
+  #site-header,
+  #sidebar,
+  #site-footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: var(--white);
+  }
+
+  .dashboard-content {
+    padding: 0;
+  }
+}

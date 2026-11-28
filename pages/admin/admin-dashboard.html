@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin dashboard - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/management.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Admin dashboard</h1>
+        <div id="page-message" class="message-box"></div>
+
+        <div class="grid grid-4 stat-grid">
+          <div class="card">
+            <p class="stat-number" id="stat-users">0</p>
+            <p>Registered users</p>
+          </div>
+          <div class="card">
+            <p class="stat-number" id="stat-facilities">0</p>
+            <p>Facilities</p>
+          </div>
+          <div class="card">
+            <p class="stat-number" id="stat-bookings">0</p>
+            <p>Bookings</p>
+          </div>
+          <div class="card">
+            <p class="stat-number" id="stat-revenue">0</p>
+            <p>Total revenue</p>
+          </div>
+        </div>
+
+        <div class="grid grid-2 grid-top grid-after">
+          <section class="card">
+            <h2>Users by role</h2>
+            <p id="role-counts"></p>
+          </section>
+
+          <section class="card">
+            <h2>System settings</h2>
+            <form id="settings-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="setting-hours">Cancellation limit (hours)</label>
+                  <input type="number" id="setting-hours" min="0" max="72">
+                  <small class="error-text" id="setting-hours-error"></small>
+                  <span class="hint">Before the slot starts.</span>
+                </div>
+                <div class="form-group">
+                  <label for="setting-currency">Currency label</label>
+                  <input type="text" id="setting-currency" maxlength="5">
+                  <small class="error-text" id="setting-currency-error"></small>
+                  <span class="hint">Shown before every price, e.g. BDT.</span>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Save settings</button>
+            </form>
+          </section>
+        </div>
+
+        <section class="card quick-links">
+          <h2>Quick links</h2>
+          <a class="btn btn-primary" href="admin-users.html">Users</a>
+          <a class="btn" href="admin-categories.html">Sports categories</a>
+          <a class="btn" href="admin-reports.html">Reports</a>
+        </section>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/manager/manager-common.js"></script>
+    <script src="../../js/admin/admin-dashboard.js"></script>
+  </body>
+</html>

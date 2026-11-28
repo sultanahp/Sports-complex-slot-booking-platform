@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <main class="auth-page">
+      <div class="auth-card">
+        <h1>Login</h1>
+        <p class="subtitle">Log in to your account.</p>
+
+        <div id="form-message" class="message-box"></div>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="name@example.com">
+            <small class="error-text" id="email-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Your password">
+            <small class="error-text" id="password-error"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Login</button>
+        </form>
+
+        <p class="auth-links"><a href="forgot-password.html">Forgot your password?</a></p>
+        <p class="auth-links">New customer? <a href="signup.html">Create an account</a></p>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/common/login.js"></script>
+  </body>
+</html>

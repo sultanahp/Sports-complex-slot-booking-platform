@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/management.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Users and manager assignments</h1>
+        <div id="page-message" class="message-box"></div>
+
+        <section class="card">
+          <h2>Create a sports complex manager</h2>
+          <p class="muted">Assign each manager to a sports complex.</p>
+          <form id="manager-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="manager-name">Full name</label>
+                <input type="text" id="manager-name" placeholder="Manager name">
+                <small class="error-text" id="manager-name-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="manager-email">Email</label>
+                <input type="email" id="manager-email" placeholder="name@example.com">
+                <small class="error-text" id="manager-email-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="manager-phone">Phone number</label>
+                <input type="tel" id="manager-phone" placeholder="01700000000">
+                <small class="error-text" id="manager-phone-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="manager-password">Temporary password</label>
+                <input type="password" id="manager-password" placeholder="6+ characters, letter and number">
+                <small class="error-text" id="manager-password-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="complex-choice">Sports complex</label>
+                <select id="complex-choice"></select>
+                <small class="error-text" id="complex-choice-error"></small>
+              </div>
+            </div>
+            <div id="new-complex-fields" class="form-row">
+              <div class="form-group">
+                <label for="new-complex-name">New complex name</label>
+                <input type="text" id="new-complex-name" placeholder="Example: Green Arena">
+                <small class="error-text" id="new-complex-name-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="new-complex-location">Location</label>
+                <input type="text" id="new-complex-location" placeholder="Example: Dhaka">
+                <small class="error-text" id="new-complex-location-error"></small>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Create manager</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <h2>All users</h2>
+          <form id="user-filter-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="user-search">Search</label>
+                <input type="text" id="user-search" placeholder="Name, email or phone">
+                <small class="error-text" id="user-search-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="user-role">Role</label>
+                <select id="user-role"><option value="">All roles</option><option value="customer">Customers</option><option value="manager">Managers</option><option value="admin">Admins</option></select>
+                <small class="error-text" id="user-role-error"></small>
+              </div>
+            </div>
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary">Search</button>
+              <button type="button" id="clear-btn" class="btn">Clear</button>
+            </div>
+          </form>
+          <p id="result-count" class="muted"></p>
+          <div id="user-table" class="table-wrap"></div>
+        </section>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/manager/manager-common.js"></script>
+    <script src="../../js/admin/admin-users.js"></script>
+  </body>
+</html>

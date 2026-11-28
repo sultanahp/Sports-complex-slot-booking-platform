@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <main class="auth-page">
+      <div class="auth-card auth-card-wide">
+        <h1>Create a customer account</h1>
+
+        <div id="form-message" class="message-box"></div>
+
+        <form id="signup-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name">Full name</label>
+              <input type="text" id="full-name" placeholder="Your full name">
+              <small class="error-text" id="full-name-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" placeholder="01700000000">
+              <small class="error-text" id="phone-error"></small>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="name@example.com">
+            <small class="error-text" id="email-error"></small>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" id="password" placeholder="Min 6, letter and number">
+              <small class="error-text" id="password-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="confirm-password">Confirm password</label>
+              <input type="password" id="confirm-password" placeholder="Type the password again">
+              <small class="error-text" id="confirm-password-error"></small>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Create account</button>
+        </form>
+
+        <p class="auth-links">Already have an account? <a href="login.html">Login</a></p>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/common/signup.js"></script>
+  </body>
+</html>

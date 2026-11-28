@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My profile - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">My profile</h1>
+
+        <div class="grid grid-2 grid-top grid-after">
+          <section class="card">
+            <h2>Profile information</h2>
+            <div id="profile-message" class="message-box"></div>
+
+            <form id="profile-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="role">Role</label>
+                  <input type="text" id="role" readonly>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email (used to log in)</label>
+                  <input type="email" id="email" readonly>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">Full name</label>
+                  <input type="text" id="full-name">
+                  <small class="error-text" id="full-name-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone number</label>
+                  <input type="tel" id="phone">
+                  <small class="error-text" id="phone-error"></small>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Save changes</button>
+            </form>
+          </section>
+
+          <section class="card">
+            <h2>Change password</h2>
+            <div id="password-message" class="message-box"></div>
+
+            <form id="password-form" novalidate>
+              <div class="form-group">
+                <label for="current-password">Current password</label>
+                <input type="password" id="current-password">
+                <small class="error-text" id="current-password-error"></small>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="new-password">New password</label>
+                  <input type="password" id="new-password" placeholder="Min 6, letter and number">
+                  <small class="error-text" id="new-password-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="confirm-password">Confirm new password</label>
+                  <input type="password" id="confirm-password">
+                  <small class="error-text" id="confirm-password-error"></small>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Change password</button>
+            </form>
+          </section>
+        </div>
+
+        <section class="card card-danger">
+          <h2>Delete account</h2>
+          <p>This cannot be undone.</p>
+          <div id="delete-message" class="message-box"></div>
+          <button type="button" id="delete-btn" class="btn btn-danger">Delete my account</button>
+        </section>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/common/profile.js"></script>
+  </body>
+</html>

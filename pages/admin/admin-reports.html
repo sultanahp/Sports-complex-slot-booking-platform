@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/management.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Reports</h1>
+
+        <section class="card">
+          <h2>Revenue report</h2>
+          <p class="muted">Paid bookings only. Refunded payments are not counted.</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="report-period">Show revenue</label>
+              <select id="report-period"><option value="daily">Daily</option><option value="monthly">Monthly</option><option value="yearly">Yearly</option></select>
+              <small class="error-text" id="report-period-error"></small>
+            </div>
+          </div>
+          <p id="revenue-total"></p>
+          <div id="revenue-table" class="table-wrap"></div>
+        </section>
+
+        <section class="card">
+          <h2>All bookings</h2>
+          <form id="booking-filter-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-search">Search</label>
+                <input type="text" id="booking-search" placeholder="Booking number, customer or facility">
+                <small class="error-text" id="booking-search-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="booking-status">Status</label>
+                <select id="booking-status"><option value="">All statuses</option><option value="pending">Pending payment</option><option value="confirmed">Confirmed</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select>
+                <small class="error-text" id="booking-status-error"></small>
+              </div>
+            </div>
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary">Search</button>
+              <button type="button" id="clear-btn" class="btn">Clear</button>
+            </div>
+          </form>
+          <p id="result-count" class="muted"></p>
+          <div id="booking-table" class="table-wrap"></div>
+        </section>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/manager/manager-common.js"></script>
+    <script src="../../js/admin/admin-reports.js"></script>
+  </body>
+</html>
