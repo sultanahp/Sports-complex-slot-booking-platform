@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My bookings - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/customer.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">My bookings</h1>
+
+        <section class="card">
+          <h3>Cancellation policy</h3>
+          <p>Paid bookings can be cancelled (and refunded) or rescheduled until <span id="policy-hours"></span> hours before the slot starts. Unpaid bookings can be cancelled at any time. You can only reschedule to an open slot of the same facility and price.</p>
+        </section>
+
+        <div id="page-message" class="message-box"></div>
+
+        <div id="booking-list"></div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/customer/my-bookings.js"></script>
+  </body>
+</html>
