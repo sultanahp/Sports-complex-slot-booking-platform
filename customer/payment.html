@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/customer.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Payment</h1>
+
+        <div id="payment-content">
+          <div class="grid grid-split grid-top">
+            <section class="card">
+              <h2>Booking summary</h2>
+              <div id="booking-summary"></div>
+            </section>
+
+            <section class="card">
+              <h2>Pay online</h2>
+
+              <div id="form-message" class="message-box"></div>
+
+              <form id="payment-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="method">Payment method</label>
+                    <select id="method">
+                    <option value="">Choose a method</option>
+                    <option value="Card">Card</option>
+                    <option value="Mobile banking">Mobile banking</option>
+                    </select>
+                    <small class="error-text" id="method-error"></small>
+                  </div>
+                  <div class="form-group">
+                    <label for="account-name">Name on card or account</label>
+                    <input type="text" id="account-name" placeholder="Full name">
+                    <small class="error-text" id="account-name-error"></small>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="account-number">Card or mobile number</label>
+                    <input type="text" id="account-number" placeholder="11 to 16 digits" inputmode="numeric">
+                    <small class="error-text" id="account-number-error"></small>
+                  </div>
+                  <div class="form-group">
+                    <label for="security-code">Security code (CVV or PIN)</label>
+                    <input type="password" id="security-code" placeholder="3 or 4 digits" inputmode="numeric">
+                    <small class="error-text" id="security-code-error"></small>
+                  </div>
+                </div>
+
+                <button type="submit" id="pay-btn" class="btn btn-primary">Pay now</button>
+                <a href="my-bookings.html" class="btn">Pay later</a>
+              </form>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/customer/payment.js"></script>
+  </body>
+</html>
