@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manager dashboard - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/management.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Manager dashboard</h1>
+        <div id="page-message" class="message-box"></div>
+
+        <div id="page-content">
+          <div class="grid grid-4 stat-grid">
+            <div class="card">
+              <p class="stat-number" id="stat-pending">0</p>
+              <p>Pending requests</p>
+            </div>
+            <div class="card">
+              <p class="stat-number" id="stat-upcoming">0</p>
+              <p>Upcoming bookings</p>
+            </div>
+            <div class="card">
+              <p class="stat-number" id="stat-today">0</p>
+              <p>Bookings today</p>
+            </div>
+            <div class="card">
+              <p class="stat-number" id="stat-revenue">0</p>
+              <p>Revenue received</p>
+            </div>
+          </div>
+
+          <section class="card">
+            <h2>Booking requests</h2>
+            <p class="muted">Reserved bookings waiting for payment. Approve after cash payment, or cancel to free the slot.</p>
+            <div id="request-list" class="table-wrap"></div>
+          </section>
+
+          <section class="card">
+            <h2>Facility usage and revenue</h2>
+            <div id="usage-list" class="table-wrap"></div>
+          </section>
+
+          <section class="card quick-links">
+            <h2>Quick links</h2>
+            <a class="btn btn-primary" href="front-desk.html">Front desk</a>
+            <a class="btn" href="manage-slots.html">Manage slots</a>
+            <a class="btn" href="manage-facilities.html">Manage facilities</a>
+            <a class="btn" href="maintenance.html">Maintenance</a>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/manager/manager-common.js"></script>
+    <script src="../../js/manager/manager-dashboard.js"></script>
+  </body>
+</html>

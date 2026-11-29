@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage facilities - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/management.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Manage facilities</h1>
+        <div id="page-message" class="message-box"></div>
+
+        <div id="page-content">
+          <section class="card">
+            <h2 id="form-title">Add a new facility</h2>
+            <form id="facility-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="facility-name">Facility name</label>
+                  <input type="text" id="facility-name" placeholder="Example: Futsal Court B">
+                  <small class="error-text" id="facility-name-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="facility-sport">Sport</label>
+                  <select id="facility-sport"><option value="">Choose a sport</option></select>
+                  <small class="error-text" id="facility-sport-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="facility-complex">Sports complex</label>
+                  <select id="facility-complex"><option value="">Choose a complex</option></select>
+                  <small class="error-text" id="facility-complex-error"></small>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="facility-description">Description</label>
+                <textarea id="facility-description" rows="3" maxlength="200" placeholder="Surface, size, lights ..."></textarea>
+                <small class="error-text" id="facility-description-error"></small>
+              </div>
+              <div class="form-group">
+                <label for="facility-image">Photo file name (optional)</label>
+                <input type="text" id="facility-image" placeholder="Example: futsal-b.jpg">
+                <small class="error-text" id="facility-image-error"></small>
+                <span class="hint">Put the picture in the images folder, then type its file name.</span>
+              </div>
+              <div class="form-buttons">
+                <button type="submit" id="save-btn" class="btn btn-primary">Add facility</button>
+                <button type="button" id="cancel-edit-btn" class="btn hidden">Cancel editing</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card">
+            <h2>Your facilities</h2>
+            <div id="facility-table" class="table-wrap"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/manager/manager-common.js"></script>
+    <script src="../../js/manager/manage-facilities.js"></script>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front desk - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/management.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Front desk</h1>
+        <div id="page-message" class="message-box"></div>
+
+        <div id="page-content">
+          <section class="card">
+            <h2>Register a walk-in customer</h2>
+            <p class="muted">For customers without an online account.</p>
+            <div id="walkin-message" class="message-box"></div>
+            <form id="walkin-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="walkin-name">Customer name</label>
+                  <input type="text" id="walkin-name" placeholder="Full name">
+                  <small class="error-text" id="walkin-name-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="walkin-phone">Phone number</label>
+                  <input type="tel" id="walkin-phone" placeholder="01700000000">
+                  <small class="error-text" id="walkin-phone-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="walkin-facility">Facility</label>
+                  <select id="walkin-facility"></select>
+                  <small class="error-text" id="walkin-facility-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="walkin-slot">Open slot</label>
+                  <select id="walkin-slot"></select>
+                  <small class="error-text" id="walkin-slot-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="walkin-method">Payment method</label>
+                  <select id="walkin-method"><option value="">Choose a method</option><option value="Cash">Cash</option><option value="Card">Card</option><option value="Mobile banking">Mobile banking</option></select>
+                  <small class="error-text" id="walkin-method-error"></small>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Register and book</button>
+            </form>
+          </section>
+
+          <section class="card">
+            <h2>Search bookings</h2>
+            <form id="search-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="search-text">Search</label>
+                  <input type="text" id="search-text" placeholder="Booking number, name, phone or facility">
+                  <small class="error-text" id="search-text-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="search-status">Status</label>
+                  <select id="search-status"><option value="">All statuses</option><option value="pending">Pending payment</option><option value="confirmed">Confirmed</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select>
+                  <small class="error-text" id="search-status-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="search-date">Slot date</label>
+                  <input type="date" id="search-date">
+                  <small class="error-text" id="search-date-error"></small>
+                </div>
+              </div>
+              <div class="form-buttons">
+                <button type="submit" class="btn btn-primary">Search</button>
+                <button type="button" id="clear-btn" class="btn">Clear</button>
+              </div>
+            </form>
+            <p id="result-count" class="muted"></p>
+            <div id="booking-table" class="table-wrap"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/manager/manager-common.js"></script>
+    <script src="../../js/manager/front-desk.js"></script>
+  </body>
+</html>

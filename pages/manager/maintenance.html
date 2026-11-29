@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/management.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Maintenance</h1>
+        <div id="page-message" class="message-box"></div>
+
+        <div id="page-content">
+          <section class="card">
+            <h2>Report damage or start maintenance</h2>
+            <p class="muted">The facility is closed for booking until it is marked repaired. Existing bookings are not cancelled automatically.</p>
+            <form id="maintenance-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="maint-facility">Facility</label>
+                  <select id="maint-facility"><option value="">Choose a facility</option></select>
+                  <small class="error-text" id="maint-facility-error"></small>
+                </div>
+                <div class="form-group">
+                  <label for="maint-description">What is damaged or needs repair?</label>
+                  <textarea id="maint-description" rows="3" maxlength="200" placeholder="Example: Net is torn, floor needs repair"></textarea>
+                  <small class="error-text" id="maint-description-error"></small>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Close facility for maintenance</button>
+            </form>
+          </section>
+
+          <section class="card">
+            <h2>Maintenance requests</h2>
+            <div id="request-table" class="table-wrap"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/manager/manager-common.js"></script>
+    <script src="../../js/manager/maintenance.js"></script>
+  </body>
+</html>
