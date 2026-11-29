@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facility details - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/customer.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <p><a href="facilities.html">Back to facilities</a></p>
+
+        <div id="details-content">
+          <section class="card" id="facility-info"></section>
+
+          <section class="card">
+            <h2>Choose a date and time</h2>
+
+            <div class="form-group">
+              <label for="slot-date">Date</label>
+              <input type="date" id="slot-date">
+              <small class="error-text" id="slot-date-error"></small>
+            </div>
+
+            <p class="muted">Tap an open slot to select it.</p>
+            <div id="slot-list"></div>
+
+            <p id="selected-summary" class="selected-summary"></p>
+            <div id="form-message" class="message-box"></div>
+            <button type="button" id="book-btn" class="btn btn-primary">Book this slot</button>
+          </section>
+
+          <section class="card">
+            <h2>Ratings and reviews</h2>
+            <div id="review-list"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/customer/facility-details.js"></script>
+  </body>
+</html>
