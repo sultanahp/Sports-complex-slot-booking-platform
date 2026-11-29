@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find facilities - Sports Complex Slot Booking Platform</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/customer.css">
+  </head>
+  <body data-root="../../">
+
+    <header id="site-header"></header>
+
+    <div class="dashboard-layout">
+      <aside id="sidebar" class="sidebar"></aside>
+
+      <main class="dashboard-content">
+        <h1 class="page-title">Find a facility</h1>
+
+        <section class="card">
+          <form id="filter-form" novalidate>
+            <div class="filter-grid">
+              <div class="form-group">
+                <label for="search-text">Facility or complex name</label>
+                <input type="text" id="search-text" placeholder="Example: Futsal">
+              </div>
+
+              <div class="form-group">
+                <label for="sport">Sport</label>
+                <select id="sport">
+                <option value="">All sports</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="location">Location</label>
+                <select id="location">
+                <option value="">All locations</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="max-price">Maximum price per slot</label>
+                <input type="number" id="max-price" min="1" placeholder="Example: 2000">
+                <small class="error-text" id="max-price-error"></small>
+              </div>
+            </div>
+
+            <div class="filter-buttons">
+              <button type="submit" class="btn btn-primary">Search</button>
+              <button type="button" id="clear-btn" class="btn">Clear filters</button>
+            </div>
+          </form>
+        </section>
+
+        <p id="result-count" class="result-count"></p>
+        <div id="facility-list" class="grid facility-grid"></div>
+      </main>
+    </div>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../../js/common/storage.js"></script>
+    <script src="../../js/common/validation.js"></script>
+    <script src="../../js/common/auth.js"></script>
+    <script src="../../js/common/layout.js"></script>
+    <script src="../../js/customer/customer-common.js"></script>
+    <script src="../../js/customer/facilities.js"></script>
+  </body>
+</html>
